@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specifity</title>
+    <style>.g{background-color: aqua;}
+        .c{background-color: blue;}
+        .f{background-color: aquamarine;}
+        
+        div{background-color: aqua;}
+        .s{background-color: blue;}
+        #er{background-color: aquamarine;}
+
+        article{font-style: italic;}
+        
+        span{background-color: aquamarine !important;}
+
+    </style>
+</head>
+<body>
+    <p class="g c f"> <b>position and order of apperance </b> if the different styles are apply on one selector like id or classes css will give importance to the selector that have been written in the last</p>
+    <div  id="er" class="s"> <b>specifity </b> the style which is more specific to selector like the style that have been applied to id is more specific to selector to as compare to class style and class style is more specific to selector as compare to element style 
+        <br>SEQUENCE OF SPECIFICITY IS
+        
+        <ol style="background-color: blueviolet;">
+            <li>inline selector example of inline selector is the list itself</li>
+            <li>id selector</li>
+            <li>class or attribute selector and pseudo class</li>
+            <li>element selector and pseudo elements</li>
+            <li>universal selector </li>
+            
+            </ol>
+    </div>
+  <article><b>origin </b> origin means the style that have applied by the browser as default if the developer applied another style  on it the cs give piority to the style applied by the developer </article>
+  <span style="background-color: blue;"><b>importance </b> primarily the cs give most importance to inline style but if developer write importance to any style it will become more pioritized by the cs even if inline style is still present</span>
+</body>
+</html>

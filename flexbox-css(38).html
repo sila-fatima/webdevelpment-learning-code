@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css flexbox</title>
+    <style>
+        .item {
+            width: 42px;
+            height: 42px;
+            background-color: lightgreen;
+            border: 2px solid black;
+            margin: 13px;
+        }
+
+        .containar1 {
+            display: flex;
+            border: 4px solid darkmagenta;
+            height: 50vh;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .list {
+            width: 42px;
+            height: 42px;
+            background-color: lightgreen;
+            border: 2px solid black;
+            margin: 13px;
+        }
+
+        .list:nth-child(4) {
+            order: 2;
+        }
+
+        .list:nth-child(2) {
+            order: 3;
+        }
+
+        .list:nth-child(3) {
+            order: 4;
+        }
+
+        .list:first-child {
+            order: 1;
+        }
+
+        /* order property is use to give order to the elements of a parent tag the bigger the order the number will come first by default the order property is 0 */
+
+
+        .containar2 {
+            display: flex;
+            border: 4px solid darkmagenta;
+            justify-content: center;
+            align-content: center;
+            /* align item is use when there is a single line you wnt to center if there are multiple lines than we use align-content */
+            /* flex-direction: column-reverse; */
+            flex-direction: row-reverse;
+        }
+
+        .containar3 {
+            display: flex;
+            border: 4px solid darkmagenta;
+            height: 50vh;
+            flex-flow: row wrap-reverse;
+            /* flex flow property is use to assign flex direction and wraping properties together */
+            gap: 15px;
+        }
+
+        /* gap property is use to give gap between each element you can give gap to row and column together by gap or you can seperate them by writing row-gap and colomn gap or you can give seperately by just writing gap then amount of row gap than amount of column gap i.e gap:30px 40px; */
+
+        .number {
+            width: 42px;
+            height: 42px;
+            background-color: lightgreen;
+            border: 2px solid black;
+        }
+
+        .alphabets {
+            width: 42px;
+            height: 42px;
+            background-color: lightgreen;
+            border: 2px solid black;
+            margin: 13px;
+        }
+
+        .containar4 {
+            display: flex;
+            border: 4px solid darkmagenta;
+            flex-grow: 1;
+
+
+        }
+
+        .a {
+            flex-grow: 2;
+        }
+
+        .containar5 {
+            display: flex;
+            border: 4px solid darkmagenta;
+            height: 50vh;
+            align-items: center;
+        }
+
+        .point {
+            width: 42px;
+            height: 42px;
+            background-color: lightgreen;
+            border: 2px solid black;
+            margin: 13px;
+        }
+
+        #one {
+            flex-shrink: 2;
+        }
+
+        /* flex shrink mean this element will shrink it self when screen become shorter */
+        #six {
+            align-self: flex-start;
+        }
+
+        /* align self means the element align itself irrespective of other elements alignment */
+    </style>
+</head>
+
+<body>
+    <div class="containar1">
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+        <div class="item"></div>
+
+    </div>
+    <div class="containar2">
+        <div class="list">1</div>
+        <div class="list">2</div>
+        <div class="list">3</div>
+        <div class="list">4</div>
+        <div class="list">5</div>
+    </div>
+    <div class="containar3">
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+        <div class="number"></div>
+    </div>
+    <div class="containar4">
+        <div class="alphabets a"></div>
+        <div class="alphabets"></div>
+
+        <div class="alphabets"></div>
+        <div class="alphabets"></div>
+        <div class="alphabets"></div>
+    </div>
+    <div class="containar5">
+        <div class="point" id="one"></div>
+        <div class="point"></div>
+        <div class="point"></div>
+        <div class="point"></div>
+        <div class="point"></div>
+        <div class="point" id="six"></div>
+        <div class="point"></div>
+        <div class="point"></div>
+    </div>
+</body>
+
+</html>

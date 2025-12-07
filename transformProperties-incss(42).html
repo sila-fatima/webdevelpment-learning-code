@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css tranform properties</title>
+    <style>.box{width: 70px;
+    transform:rotate3d(2,2,1,40deg);
+    /* there is no difference between rotate z and normal rotate for rotate 3d ask chatgpt */
+    height: 60px;
+    background-color: aqua;
+    border: 2px solid black;}
+    .box2{width: 70px;
+        transform:scale3d(2,2,1);
+        /* scale means to increase the size according to the number given and 3d mean the object will use extra z axises so whenever you need to apply z property you need to apply 3d first */
+    height: 60px;
+    background-color: rgb(171, 123, 207);
+    border: 2px solid black;}
+   .box3{ width: 70px;
+    transform: skew(20deg,20deg);
+    /* skew means to pull the vertical and horizontal corner if you write x axis it will pull upper right corner and lower left corner and in y axis vive versa */
+    height: 60px;
+        transform-origin: 155% 282%;
+        /* transform origin tell you the starting point from where you need to apply transform properties */
+    background-color: rgb(6, 162, 71);
+    border: 2px solid black;}
+    .box4{height: 60px;
+        width: 70px;
+    background-color: rgb(177, 66, 143);
+    transform: translate(50px,15px) skewY(24deg);
+    /* translate means to leave the certain space from the respective axis if you want to apply multiple transform properties you can apply them by just giving space in the same property*/
+    border: 2px solid black;}
+    .containar{width: 80vw;
+    height: 50vh;
+border: 4px solid darkred;
+display: flex;
+gap: 45px;}
+    </style>
+</head>
+<body>
+    <div class="containar">
+        <div class="box"> kksuigjck </div>
+        <div class="box2">dlksokdk</div>
+        <div class="box3">mksx;lskd</div>
+        <div class="box4">jidsiofk</div>
+    </div>
+</body>
+</html>

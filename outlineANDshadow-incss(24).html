@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shadow and outline</title>
+  <style>
+    div {
+      /* border: 7px solid rgb(1, 6, 14); */
+      padding: 25px;
+
+      box-shadow: inset 2px 1px 3px 4px #080d75;
+    }
+
+    p {
+      border: 2px solid black;
+      border-radius: 10px;
+      /* border raduis is use to curve the border if ewe want to corve the outline we need to use the to curve the border first */
+      box-shadow: 2px 5px 4px 3px #000}
+      h1{ text-shadow :-3px 2px 4px #080d75; ;}
+      /* xoffset yoffset blur color */
+      article{border: 5px solid green;
+      outline: 5px solid rgb(143, 11, 33);
+    outline-width: 9px;
+  outline-offset: 12px;}
+  </style>
+  <!-- /* to add shadow inside you need to type inset format of giving number is x offset y offset blur spread color */ -->
+</head>
+
+<body>
+  <div> i am inset </div>
+  <p>i am without inset</p>
+  <h1>text shadow</h1>
+  <article>outlinesoutline is same as border it apply after border it is not a part of box model outline space can be increase and decrease</article>
+</body>
+
+</html>

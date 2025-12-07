@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>evenyt bubbling </title>
+    <!--  event bubling means jab apne kisi element ke grand child child aur paren teenon pr koi event lagaya hai tou grand child ka event chalane uska uske father ka aur grand father ka teeno ka event chalega and to stop this you need to write event function stop propogation-->
+    <style>
+        .parent {
+            padding: 15px;
+            background-color: yellow;
+        }
+
+        .child {
+            background-color: red;
+            padding: 15px;
+        }
+
+        .grandchild {
+            background-color: brown;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <div class="child">
+            <div class="grandchild">i am grand child</div>
+        </div>
+    </div>
+    <script>
+        document.querySelector(".parent").addEventListener("click", (e) => {
+            e.stopPropagation()
+            alert("parent has been clicked")
+        })
+        document.querySelector(".child").addEventListener("click", () => { alert("child has been clicked") })
+        document.querySelector(".grandchild").addEventListener("click", (e) => { e.stopPropagation();
+            alert("grandchild has been clicked") })
+    </script>
+
+</body>
+
+</html>

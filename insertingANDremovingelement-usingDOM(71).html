@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .yellow {
+            background-color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main red yellow white" style="display: block;" name> hello word
+        <div class="box">i am a box</div>
+
+        <div class="box">
+            i am another box</div>
+    </div>
+    <script>
+        let div = document.createElement("div")
+        //  help to creat element
+        div.innerHTML = "<b> i have been inserted</b>"
+        // help to insert text in an element
+        div.setAttribute("class", "editone")
+        // help to set attribute
+        document.querySelector(".box").replaceWith(div)
+        // tell where to add inserted element after will add after befre will add before it the elemnt adjacent will add it in the end of that element and prepand in the start
+
+        //  TO INSERT ELEMENTOR TEXT OR HTML CODE DO THIS
+        let h1 = document.createElement("h1");
+        h1.textContent = "This is a heading";
+        document.querySelector(".main").insertAdjacentElement("afterbegin", h1)
+        document.querySelector(".main").insertAdjacentText("beforebegin", "i am new")
+        document.querySelector(".main").insertAdjacentHTML("afterend", "<b> this is how you insert thing</b>")
+    </script>
+    <script src="./javascript/insertingANDremovingelementUsingDom(71).js"></script>
+</body>
+
+</html>

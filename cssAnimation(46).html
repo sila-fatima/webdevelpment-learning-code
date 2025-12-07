@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css animation</title>
+    <style>
+        .containar {
+            background-color: aqua;
+            width: 80vw;
+            height: 80vh;
+        }
+
+        .box {
+            background-color: rgb(13, 91, 91);
+            height: 90px;
+            width: 90px;
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; or you can write it seperately as */
+            animation-name: myanimation;
+            animation-timing-function: ease-in-out;
+            animation-duration: 6s;
+            animation-delay: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+
+            /* tells how the animated element should move */
+            animation-play-state: paused;
+            /* pause the element at which ever place it is  */
+        animation-fill-mode: forwards;}
+        /* stops the element at the condition given */
+
+        @keyframes myanimation {
+            from {}
+
+            to {
+                transform: translateX(40vw);
+                background-color: black;
+            }
+        }
+        
+        
+    </style>
+</head>
+
+<body>
+    <div class="containar">
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>

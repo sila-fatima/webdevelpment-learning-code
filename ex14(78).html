@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise 14</title>
+    <style>
+        body {
+            background-color: black;
+            
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .containar {
+            text-transform: capitalize;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 29px;
+            opacity: 60%;
+        }
+
+        #one {
+            padding-bottom: 10px;
+            color: white;
+            padding-top: 5px;
+        }
+
+
+        #two {
+            padding-bottom: 10px;
+            color: white;
+        }
+
+
+        #three {
+            padding-bottom: 10px;
+            color: white;
+        }
+
+        #four {
+            padding-bottom: 10px;
+            color: white;
+        }
+
+
+        #five {
+            padding-bottom: 10px;
+            color: white;
+        }
+
+        
+
+        .loading::after {
+            content: '';
+            animation: dots 2s linear 1s infinite
+        }
+
+        @keyframes dots {
+            0% {
+                content: '';
+            }
+
+            30.3% {
+                content: '.';
+            }
+
+            60.6% {
+                content: '..';
+            }
+
+            90.9% {
+                content: '...';
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="containar">
+        <div id="one"></div>
+        <div id="two"></div>
+        <div id="three"></div>
+        <div id="four"></div>
+        <div id="five"></div>
+    </div>
+    <script src="./javascript/ex14(78).js"></script>
+</body>
+
+</html>

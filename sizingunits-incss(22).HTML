@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sizing units</title>
+    <style>
+        html {
+            font-size: 18px;
+        }
+
+        .a {
+            border: 2px solid black;
+            background-color: aquamarine;
+            width: 1518px;
+            box-sizing: border-box;
+        }
+
+        .b {
+            border: 2px solid black;
+            background-color: blue;
+            width: 99vw;
+            box-sizing: border-box;
+        }
+
+        .c {
+            border: 2px solid black;
+            background-color: rgb(37, 204, 67);
+            width: 100vh;
+            height: 20vh;
+        }
+
+        .d {
+            border: 2px solid black;
+            background-color: blueviolet;
+            font-size: 15px;
+        }
+
+        .d p {
+            font-size: 2em;
+        }
+
+        .e {
+            border: 2px solid black;
+            background-color: rgb(177, 61, 154);
+            width: 30vw;
+
+            margin: 23px 50px;
+        }
+
+        .f {
+            border: 2px solid black;
+            background-color: rgb(86, 122, 137);
+            width: 70vw;
+            margin: auto;
+        }
+
+        .g {
+            border: 2px solid black;
+            background-color: rgb(226, 43, 43);
+            font-size: 2rem;
+        }
+
+        .h {
+            border: 2px solid black;
+            background-color: yellow;
+
+            font-size: 2vmin;
+        }
+        .i{ border: 10px solid black;
+            background-color: darkgreen;
+        width: 70vw;
+    height: 70vw;}
+    .i>p{width: 60%;
+    height: 50%;
+border: 2px solid pink;}
+ .i>span {border: 2px solid rgb(16, 16, 155);
+width: 70%;height: 80px;display: block;
+}
+    </style>
+</head>
+
+<body>
+    <div class="a">pixel universal size given by chrome as default</div>
+    <div class="b">vw used to make website responsive for example if we give the maximum size of our screen to certain
+        element it will look ok on our screen but on other devices our code will be cut and we need to use horizontal
+        bar to see the full code to get out of this problem we use vw </div>
+    <div class="c">vh means to give certain element a certain amount of height or width on screen</div>
+    <div class="d">
+        <p>em means to multiply the given width with certain number </p>
+    </div>
+
+    <div class="e">you can also give margin seperately on horizontal and vertical </div>
+    <div class="f">margin auto is used to put equal margin on both side in this way that are writen content in element
+        come to the center it will only work on block element it will not apply on iline element </div>
+    <div class="g">rem means to multiply the root element width with certain number</div>
+    <div class="h">vmin and vmax ,kabhi height width se choti hoti ahi jaise laptop mein width height se choti hai aur
+        kabhi height width se bari hoti hai jaise mobile mein tou jab badi cheeze ke through size dienge ge matlab agar
+        screen ki width ziada hain height se tou height ki given number percent size denge us cheez ko and viceversa is
+        done through vmax </div>
+        <div class="i"><p>percent means give certain percent size of the parent tag to the current element
+        </p><span>for example Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, molestias ducimus. Ea.</span></div>
+</body>
+
+</html>

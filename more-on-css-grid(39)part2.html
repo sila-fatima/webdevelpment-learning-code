@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css grid explaination by grid line grid area</title>
+    <style>
+        .containar{border: 4px solid black;
+        display: grid;
+    grid-template-areas: "header nav nav"
+                "side article article"
+                "footer footer footer"; 
+                gap: 5px;
+     
+}
+    
+            .item{border:2px solid greenyellow;
+            height: 55px;}
+        /* width: 40px;
+    height: 80px;} */
+        .a{grid-area: footer;}
+        .b{grid-area: nav;}
+        .c{grid-area: article;}
+        .e{grid-row: side;}
+         .containar2{border: 4px solid rgb(11, 15, 133);
+            height: 30vh;
+            width: 46vw;
+        display: grid;
+    /* grid-template-columns: 1fr 2fr 1fr;} */
+    grid-template-columns:  15px 20px ;
+    grid-template-rows:repeat(2,26px
+    ) ;
+    /* when you goive width and height in vh or vw you will give row and colomn hight or width in f it means fraction you can also write this by repeat(3) and you can also give max minum width or heieght repeat(3),maxmin(1fr,2fr*))*/
+    justify-content: center;
+    align-content: center;}
+/* justify is use for colommn and align is use for rows and content is use when our colomn and rows and shorter than the hight and width*/
+    .list{border: 2px solid red;}
+        
+    </style>
+</head>
+<body>
+    <div class="containar">
+        <div class="item a">1</div>
+        <div class="item  b">2</div>
+        <div class="item c">3</div>
+        <div class="item d" >4</div>
+        <div class="item e">5</div>
+
+    </div>
+    <div class="containar2">
+        <div class="list">1</div>
+        <div class="list">2</div>
+        <div class="list">3</div>
+        <div class="list">4</div>
+
+    </div>
+</body>
+</html>

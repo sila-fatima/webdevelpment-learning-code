@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS OVERFLOW</title>
+    <style>
+        div {
+            /* white-space: nowrap; */
+            width: 50vw;
+            height: 20vh;
+            border: 2px solid black;
+            /* overflow: auto; */
+            overflow: scroll;
+        }
+
+        p {
+            width: 3vw;
+            height: 50vh;
+            border: 2px solid black;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            overflow: scroll;
+        }
+
+        /* overflow: clip;} if we use overflow c;lip we cant see the hidden text means we cant put scroll bqar except that overflow ellipse and clip are same */
+        article {
+            width: 15px;
+            height: 150px;
+            border: 2px solid black;
+            overflow-y: hidden;
+            overflow-x: auto;
+          
+        }
+
+        /* another way of writing this is overflow:hidden auto; */
+    </style>
+</head>
+
+<body>
+    <div>overflow scroll always give scroll bar even though text is not over flowing while overflow auto will only give
+        scroll bar when text is overflowing
+        white space nowrap means the text will only show horizontally of the particullar element for example Lorem ipsum
+        dolor sit, amet consectetur adipisicing elit. Soluta, delectus illum facere id autem accusamus ex cumque laborum
+        quisquam at aspernatur ratione sed necessitatibus adipisci laudantium eos rerum saepe inventore minus doloremque
+        earum amet sequi corrupti est. Eligendi ratione adipisci voluptates. Libero ex quis ipsum laudantium dolor
+        voluptates recusandae numquam inventore iure ducimus, excepturi molestiae tenetur vitae labore sapiente, non,
+        quam minima. Laborum distinctio voluptatibus tempora labore aliquid autem inventore et dignissimos repellendus
+        reprehenderit ipsam voluptate repudiandae delectus accusantium vero hic, fuga expedita perspiciatis explicabo
+        maxime quia ipsum necessitatibus! Temporibus iste tenetur laboriosam cum? Maiores.</div>
+    <p>another property of overflow are for example Lorem, ipsum dolor sit amet consectetur adipisicing elit. Optio
+        quasi amet asperiores magni consequatur facere suscipit. Provident fuga iste qui ratione quas aut, dolores
+        maiores expedita! Tempore eaque, repudiandae similique illo nesciunt odio natus fugit earum praesentium
+        cupiditate velit sed cumque aut, ea enim facere. Asperiores repellendus blanditiis amet aspernatur quibusdam
+        neque, dicta soluta distinctio, facilis natus aliquam! Ducimus ullam atque iste nisi minima dolores ipsum soluta
+        quasi officiis illum. Distinctio fuga facilis iusto quo quis nulla asperiores corrupti nihil nam, incidunt at
+        molestias numquam reprehenderit perferendis voluptates alias!</p>
+    <article>we can handle overflow scroll bar on horizontal and vertical side manually as well vertical side called y
+        where as horizzontal side call x forexample Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cum
+        molestias totam adipisci error dolor maxime ipsum officia cumque? Perferendis ab animi maiores adipisci
+        doloribus expedita id voluptate impedit. Accusamus impedit officia a sapiente fugiat sit, quos odit recusandae
+        totam esse soluta vitae illum eaque consequatur sint quo labore fugit praesentium possimus iure deserunt aliquid
+        in. Quo iusto, aperiam labore id accusantium delectus ea molestias velit dicta nostrum minus saepe officia
+        quidem, obcaecati enim necessitatibus accusamus quia? Enim, quo? Sunt, fuga! </article>
+
+</body>
+
+</html>

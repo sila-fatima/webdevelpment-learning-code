@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>more on css selector</title>
+    <style>
+        .box:first-child {
+            background-color: aquamarine;
+        }
+
+        .box:first-child::first-line {
+            color: blue;
+        }
+
+        .boxes * {
+            border: 2px solid black;
+        }
+
+        [data-color="red"] {
+            background-color: red;
+        }
+
+        .box:nth-child(5) {
+            background-color: blueviolet;
+        }
+
+        .box:last-child {
+            background-color: brown;
+        }
+
+        .box:nth-last-child(2) {
+            background-color: green;
+        }
+
+        /* .box:nth-child(even){background-color: skyblue;} */
+        .box:nth-child(4)::first-letter {
+            color: rgb(41, 154, 88);
+            font-size: 20px;
+        }
+
+        .box:nth-child(6)::before {
+            content: " hello iam before";
+            color: blue;
+        }
+
+        .box:nth-child(6)::after {
+            content: " hello iam after";
+            color: blue;
+        }
+
+        ::selection {
+            background-color: rgb(74, 74, 138);
+            color: white;
+        }
+
+        input::placeholder {
+            color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div class="box">first child and first line elements fpr exampleLorem ipsum, dolor sit amet consectetur
+            adipisicing elit. Est, sint Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit voluptatibus
+            odio, corrupti, repellat ullam numquam possimus accusamus nesciunt consectetur similique recusandae minima
+            officiis quasi harum magni iste architecto. Iste, nisi voluptates. Iure, quasi reprehenderit!
+        </div>
+        <div class="box">all child selector</div>
+        <div class="box" data-color="red">attribute selector</div>
+        <div class="box">first letter</div>
+        <div class="box">nth selector and its examples</div>
+        <div class="box">before and after</div>
+
+        <div class="box">nth selector and its examples</div>
+        <div class="box">nth selector and its examples</div>
+
+    </div>
+    <input type="text" placeholder="type your name">
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css variables</title>
+    <style>
+        :root {
+            --defcolor: rgb(30, 140, 58);
+            --textcolor: rgb(175, 10, 10);
+            --defpad: 0;
+            --defmargin: 0;
+        }
+
+        div {
+            background-color: var(--defcolor);
+            color: var(--textcolor);
+            padding: var(--defpad);
+            margin: var(--defmargin);
+        }
+
+        ul {
+            display: flex;
+        }
+
+        li {
+
+            --defpad: 19px;
+            padding-left: var(--defpad);
+        }
+
+        ul li {
+            --defcolor: blue;
+            background-color: var(--defcolor);
+            color: var(--textcolor);
+            list-style: none;
+        }
+    </style>
+</head>
+
+<body>
+    <p>variables are like container in which we can put properties tat you can use with any element css variable can
+        hold multiple things not only colors root is a global variable you can also make local variable loacal variables
+        are used to put certain style on an elements(itself,class or id) its child and desendants div is the example of
+        global variable while as ul is the example of local selector</p>
+    </p>
+    <ul>
+        <li>home</li>
+        <li>insert</li>
+        <li>file </li>
+        >
+    </ul>
+    <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum minus voluptatibus libero harum maxime cum
+        consequuntur suscipit itaque aliquam voluptates, necessitatibus quia at, quidem nam, tenetur provident? Quod
+        dolor excepturi vel nesciunt repudiandae dolores error, et ad totam nisi fuga sit inventore eum voluptatum.
+        Laboriosam.</div>
+
+</body>
+
+</html>

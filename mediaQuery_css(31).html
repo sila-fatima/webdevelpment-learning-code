@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css media queries</title>
+    <style>
+        
+                body {
+                    background-color: rgb(146, 80, 136);
+                    color: black;
+                }
+        
+                div {
+                    display: flex;
+                }
+        
+                .box {
+                    padding: 19px;
+                    margin: 3px;
+                    width: 15vw;
+                    height: 6vh;
+                    background-color: aqua;
+                }
+        @media  screen and (max-width: 455px){
+            body {
+                background-color: blueviolet;
+                color: white;
+            }
+
+            div{
+                flex-direction: column;}
+              .box{  background-color: darkblue;
+            
+        }
+    }
+    
+
+        /* @media screen and (orientation: portrait) {
+            body {
+                color: rgb(11, 7, 129);
+            }
+
+        } */
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="box"></div>
+        <div class="box"> </div>
+
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quis, eligendi unde. Dolorem officiis tempore nisi
+        temporibus voluptatem! Quod, accusamus sit. Aut culpa molestiae iure a? Sunt soluta expedita aut fugit ipsum
+        molestiae veritatis est!</p>
+</body>
+
+</html>
+<!-- style on the element should be apply before media query or else media query will not work -->

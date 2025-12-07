@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBJECT FIT AND POSITION</title>
+    <style>
+        .head {
+            width: 90vw;
+            height: 80vh;
+            background-image: url(https://cdn.pixabay.com/photo/2024/05/26/10/15/bird-8788491_1280.jpg);
+            background-position: center ;
+            border: 2px solid black;
+            background-repeat: no-repeat;
+            
+            
+        }
+        /* backround position property is use to tell which part of the image is shown when the image is to big similarly when the image is to short in baclkground it will start to repeat itselt to over come you need to write background-repeat: no-repeat; you can also chose not to just repeat it from x or y axis */
+
+        .main {
+            background-color: rgb(83, 6, 6);
+            width: 280px;
+            height: 190px;
+            border: 2px solid black;
+        }
+
+        img {
+            width: 280px;
+            height: 190px;
+            object-fit: cover;
+            /* the object fit cover is use to amintain the pic without streching it on its exact ratio by cropping it
+    if the picture is streched it is using object fit fill property which is set by default if you apply contain it wont crop the picture but it will make the picture small in size to make it adjustable while scale down just make the picture small irrespective of its width and height */
+            object-position: center;
+            object-position:-20px 10px ;
+        }
+
+        /* with the help of position propert you can chose the area which you want to see by writing and other area will crop it selt or you can use this to give distance */
+    </style>
+</head>
+
+<body>
+    <div class="head">
+
+        <div class="main">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl37Ha8cXj2c-sdAN1bfoPl31dXDgypc55Kw&s"
+                alt="">
+        </div>
+    </div>
+</body>
+
+</html>

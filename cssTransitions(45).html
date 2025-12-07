@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition property</title>
+    <style>
+        .containar {
+            background-color: palevioletred;
+            width: 60vw;
+            height: 40vh;
+        }
+
+        .header {
+            background-color: blueviolet;
+            width: 70px;
+            height: 80px;
+            /* transition-property: all;
+            transition-timing-function: ease-in-out;
+            transition-duration: 3s;
+            transition-delay: 1s;
+            another way of writing this is */
+            transition: all 3s ease-in 1s;}
+        
+
+        /* on transition property we write the property on which we want to apply transition like color ,backgroundcolor etc */
+        .s {
+            transform: translate(20vw, 15vh);
+            background-color: rgb(62, 3, 62);
+            scale: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="containar">
+        <div class="header "></div>
+    </div>
+</body>
+
+</html>

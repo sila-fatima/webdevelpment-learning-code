@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS display properties</title>
+    <style>
+        .s {
+            border: 4px solid black;
+            display: inline;
+            margin: 45px;
+            padding: 45px;
+        }
+
+        strong {
+            border: 4px solid purple;
+            visibility: hidden;
+        }
+
+        /* hidden means the element will hide but the space that it is covering will remain but blank */
+        .g {
+            border: 4px solid black;
+            display: inline-block;
+            margin: 45px;
+            padding: 45px;
+        }
+
+        /* by default if we apply margin or padding to block element the margin and pading wouldnot apply on the top to apply it on the top we need to type display:inline-block */
+        /* inline- block display margin doesnot collapse with any inline or block element */
+
+        span {
+            border: 4px solid blue;
+            display: block;
+            margin: 45px;
+            padding: 45px;
+        }
+
+        article {
+            border: 4px solid green;
+            display: none;
+        }
+
+        /* display none means it will vanish without leaving any trace */
+    </style>
+</head>
+
+<body>
+    <div class="s">hello i am a block</div>
+
+    <strong>i am hidden</strong>
+    <div class="g">after changing properties i am inline</div>
+
+    <span>i am inline</span>
+    <span>after changing proprerties i am block</span>
+    <article>i am none </article>
+</body>
+
+</html>
